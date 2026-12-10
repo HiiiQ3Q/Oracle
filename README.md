@@ -1,2 +1,2 @@
-# -hichan-oracle
+# oracle
 神託所
